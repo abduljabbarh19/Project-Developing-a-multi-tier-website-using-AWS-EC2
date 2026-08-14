@@ -1,0 +1,37 @@
+Description:
+Amazon Elastic Compute Cloud (Amazon EC2) offers scalable computing capacity within the AWS cloud. 
+By using Amazon EC2, you eliminate the need for upfront hardware investment, enabling faster development 
+and deployment of applications. You can launch any number of virtual servers, configure security and networking, 
+and manage storage as required. EC2 also allows you to scale resources up or down based on traffic demands, 
+ensuring cost efficiency and reducing the need to predict future load.
+
+Problem Statement:
+Company ABC plans to migrate its product to AWS. Their current setup includes:
+1. MySQL Database
+2. Website built with PHP
+
+To ensure high availability, the company requires Auto Scaling for the website.
+
+Steps to Implement the Solution:
+1. Launch an EC2 instance.
+2. Enable Auto Scaling for a minimum of 2 instances.
+3. Create an RDS instance.
+4. In the RDS instance, create:
+   - Database Name: teks
+   - Table Name: data
+   - Database Password: teks1234
+5. Update the website’s hostname to point to the RDS database.
+6. Configure security groups to allow traffic from EC2 instances to the RDS instance.
+7. Allow all traffic to the EC2 instances.
+
+
+Abstract
+presentation
+
+1)VPC-SUBNET-ROUTE TABLE-IGW-NGW
+
+2)EC2-RDS-ALB-ASG-CloudFront-Route53
+  create an RDS(mysql)--> launch instance-->install apache2 and other packages-->change index.html with index.php-->modify index.php
+
+ASG-->AMI and Launch template
+
